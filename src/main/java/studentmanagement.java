@@ -1,24 +1,12 @@
-mvnpublic class StudentManagement {
-
-    public static String getStudentResult(int marks) {
-        if (marks >= 50) {
-            return "PASS";
-        } else {
-            return "FAIL";
-        }
-    }
-
-    public static void main(String[] args) {
-
-        String studentName = "Arun";
-        int registerNumber = 101;
-        int marks = 75;
-
+public class studentmanagement
+{
+    public static void main(String[] args)
+    {
         System.out.println("STUDENT MANAGEMENT SYSTEM");
         System.out.println("-------------------------");
-        System.out.println("Student Name: " + studentName);
-        System.out.println("Register Number: " + registerNumber);
-        System.out.println("Marks: " + marks);
-        System.out.println("Result: " + getStudentResult(marks));
+        System.out.println("Student Name: Arun");
+        System.out.println("Register Number: 101");
+        System.out.println("Marks: 75");
+        System.out.println("Result: PASS");
     }
 }
